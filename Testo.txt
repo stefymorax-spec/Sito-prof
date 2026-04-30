@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Educazione Motoria - Docente</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f0f4f8;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #2563eb;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Prof. Educazione Motoria</h1>
+    <p>Sito ufficiale del docente</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#lezioni">Lezioni</a>
+    <a href="#esercizi">Esercizi</a>
+    <a href="#contatti">Contatti</a>
+</nav>
+
+<section id="home">
+    <h2>Benvenuti</h2>
+    <p>Questo sito è dedicato agli studenti per attività, esercizi e comunicazioni di educazione motoria.</p>
+</section>
+
+<section id="lezioni">
+    <h2>Lezioni</h2>
+    <ul>
+        <li>Coordinazione motoria</li>
+        <li>Atletica leggera</li>
+        <li>Giochi di squadra</li>
+    </ul>
+</section>
+
+<section id="esercizi">
+    <h2>Esercizi</h2>
+    <p>Stretching, riscaldamento e attività fisica da svolgere anche a casa.</p>
+</section>
+
+<section id="contatti">
+    <h2>Contatti</h2>
+    <p>Email docente: docente@email.it</p>
+</section>
+
+<footer>
+    <p>© 2026 Educazione Motoria</p>
+</footer>
+
+</body>
+</html>
